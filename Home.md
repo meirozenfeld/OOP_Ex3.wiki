@@ -1,1 +1,16 @@
-Welcome to the OOP_Ex3 wiki!
+**Welcome to my project!**
+
+This project was written by  Rosenfeld Meir. This project is exercise 3 in object oriented course and he called "Maze of waze 2". The project is focused on graph and its possibilities (play manualy and automaticly game).
+
+**The main clases of the project are:**
+* NodeData
+* EdgeData
+* FruitData
+* RobotData
+* DGraph
+* Graph_Algo
+* GuiGraph
+
+**Example of game**
+
+![](http://www.up2me.co.il/imgs/89062787.png)
