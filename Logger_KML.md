@@ -1,5 +1,14 @@
 This class create kml file that gives option to see the game on google earth map.
 
+**for example: (senario 23)**
+
+horses represent robots=mice
+
+dollars represent banana=cheese
+
+euro represent apple=cookie
+
+![](http://www.up2me.co.il/imgs/62173408.png)
 
 
 
