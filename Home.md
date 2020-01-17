@@ -2,7 +2,7 @@
 
 This project was written by  Rosenfeld Meir. This project is exercise 3 in object oriented course and he called "Maze of waze 2". The project is focused on graph and its possibilities (play manualy and automaticly game).
 
-**packages:**
+**Packages:**
 * gamae client
 * MyAlgorithms
 * MydataStracture
