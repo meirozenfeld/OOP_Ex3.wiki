@@ -1,4 +1,4 @@
-This class create fruits (cheese and cookies) with variables:
+**This class create fruits (cheese and cookies) with variables:**
 
 type- 1= cookie, -1=cheese.
 
