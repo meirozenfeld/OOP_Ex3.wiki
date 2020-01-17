@@ -1,9 +1,12 @@
-This class create robots (mice) with variables:
-	 id- id of the robot.
-	 src- node source of the robot.
-	 location- 
-	 path;
+**This class create robots (mice) with variables:**
 
+id- id of the robot.
+
+src- node source of the robot.
+
+location- point location of robot.
+
+path- path of nodes to the nearest fruit. (used in automatic game algorithm)
 
 **This class include the methods (the relevant):**
 * Constractors
