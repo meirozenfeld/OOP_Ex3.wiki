@@ -11,6 +11,6 @@ This project was written by  Rosenfeld Meir. This project is exercise 3 in objec
 * Graph_Algo
 * GuiGraph
 
-**Example of game**
+**Example of game:**
 
 ![](http://www.up2me.co.il/imgs/89062787.png)
