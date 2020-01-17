@@ -16,7 +16,7 @@ euro represent apple=cookie
 
 **variables:**
 
-gam- the game that is played.
+game- the game that is played.
 
 gr- the graph.
 
