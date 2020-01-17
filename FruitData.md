@@ -4,9 +4,9 @@ type- 1= cookie, -1=cheese.
 
 tagF- how many fruits on edge (used in smartPosition method.
 
-src- node source of fruit edge.
+src- source node of fruit edge.
 
-dest- node dest of fruit edge.
+dest- dest node of fruit edge.
 
 withRobot- if a robot is on its way to fruit 0=no, 1=yes.
 
