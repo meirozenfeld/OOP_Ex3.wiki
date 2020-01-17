@@ -2,6 +2,8 @@ This class create kml file that gives option to see the game on google earth map
 
 **for example: (senario 23)**
 
+yellow push pin represent vertex
+
 horses represent robots=mice
 
 dollars represent banana=cheese
