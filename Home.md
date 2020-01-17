@@ -9,7 +9,8 @@ This project was written by  Rosenfeld Meir. This project is exercise 3 in objec
 * RobotData
 * DGraph
 * Graph_Algo
-* GuiGraph
+* MyGuiGame
+* Logger_KML
 
 **Example of game:**
 
