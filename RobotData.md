@@ -2,9 +2,9 @@
 
 id- id of the robot.
 
-src- node source of the robot.
+src- source node of the robot.
 
-location- point location of robot.
+location- location point of the robot.
 
 path- path of nodes to the nearest fruit. (used in automatic game algorithm)
 
