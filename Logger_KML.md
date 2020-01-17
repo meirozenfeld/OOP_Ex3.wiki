@@ -27,6 +27,7 @@ str- kml text.
 fileName- file name. (by senario game)
 
 fruits- list for fruits
+
 robots- list for robots
 
 
