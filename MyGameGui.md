@@ -93,6 +93,10 @@ when the time end: (game over window)
 
 
 
+
+
+
+
 * automatic - 
 
 press on "play" on the menubar and then choose "automatic game"
@@ -100,3 +104,17 @@ press on "play" on the menubar and then choose "automatic game"
 then a senario window will open: choose a number between 0-23 (0 for example)
 
 ![](http://www.up2me.co.il/imgs/89409798.png)
+
+now the game will start and the mice will eat the cheese and cookies automatically and efficiently:
+
+![](http://www.up2me.co.il/imgs/80902681.png)
+
+
+
+
+
+when the time end: (game over window)
+
+![](http://www.up2me.co.il/imgs/78758187.png)
+
+
