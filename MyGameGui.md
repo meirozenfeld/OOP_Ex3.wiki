@@ -48,7 +48,7 @@ int numRob - num of game robots.
 
 * initFruit - get string of fruit and entering to the fruits list
 
-*initRobots - get string of robot and entering to the robots list
+* initRobots - get string of robot and entering to the robots list
 
 * initInfoGame - get string of info game and save this.score and this.numRob
 
@@ -62,6 +62,27 @@ direction - green circle
 
 weight (time to cross the edge) -  blue number
 
-mice cheese and cookie
- 
+mice cheese and cookies.
 
+* smartPosition -  help method to position robots in a smart place (how many fruits on edge)
+and also connecting between fruit to edge by distance between vertex and distance between fruit to source and dest.
+
+* manual -
+
+press on "play" on the menubar and then choose "manual game"
+
+then a senario window will open: choose a number between 0-23 (0 for example)
+
+![](http://www.up2me.co.il/imgs/89409798.png)
+ 
+then instructions window:
+
+![](http://www.up2me.co.il/imgs/4916274.png)
+
+senario game:
+
+![](http://www.up2me.co.il/imgs/47692091.png)
+
+
+now you have to click the mouse you wand to move (click 1 time)
+and then you have to click on the destination point (only neighbors)
