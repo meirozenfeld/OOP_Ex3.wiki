@@ -86,3 +86,17 @@ senario game:
 
 now you have to click the mouse you wand to move (click 1 time)
 and then you have to click on the destination point (only neighbors)
+
+when the time end: (game over window)
+
+![](http://www.up2me.co.il/imgs/97834143.png)
+
+
+
+* automatic - 
+
+press on "play" on the menubar and then choose "automatic game"
+
+then a senario window will open: choose a number between 0-23 (0 for example)
+
+![](http://www.up2me.co.il/imgs/89409798.png)
