@@ -27,7 +27,7 @@ The project includ 2 executible files of jar (online and offline).
 
 
 
-**Table of KML senario** (moves and grades)
+**Table of KML senario** (moves and grades) **notice:** this Ex3 results
 
 
 ![](http://www.up2me.co.il/imgs/37726865.png)
