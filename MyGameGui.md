@@ -127,6 +127,7 @@ when the time end: (game over window)
 
 
 * GameServerInfo - (Game options on menubar)
+
 This option shows the details of the game on the online server.
 
 variables:
