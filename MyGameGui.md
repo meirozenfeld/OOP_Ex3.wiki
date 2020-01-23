@@ -68,6 +68,7 @@ mice cheese and cookies.
 and also connecting between fruit to edge by distance between vertex and distance between fruit to source and dest.
 
 * manual -
+This method calculate the user's mouse click compares to the location of the robots and their destination.
 
 press on "play" on the menubar and then choose "manual game"
 
@@ -99,6 +100,10 @@ when the time end: (game over window)
 
 * automatic - 
 
+This method passing all robots and fruits and checking which fruit is closestto some robot with shortestPathDist method.
+Then the method save the shortest path to the robot and take him to the next edge.
+
+
 press on "play" on the menubar and then choose "automatic game"
 
 then a senario window will open: choose a number between 0-23 (0 for example)
@@ -118,3 +123,23 @@ when the time end: (game over window)
 ![](http://www.up2me.co.il/imgs/78758187.png)
 
 
+
+* GameServerInfo - 
+This option shows the details of the game on the online server.
+
+variables:
+
+int gpCount - how many games i played
+
+int level - my max level
+
+int myGrade []=new int [24]- my best scores on every senario
+
+int moveArr [] =new int [24] - requested move
+
+Hashtable<Integer, Integer> allGrade=new Hashtable<Integer, Integer>() - key=id, value=senario (value not used) grade of all who pass me
+
+int myPlace []= new int [24] - my place compared the other students
+
+
+![](http://www.up2me.co.il/imgs/1762448.png)
