@@ -1,7 +1,7 @@
 **Welcome to my project!**
 
 This project was written by  Rosenfeld Meir. This project is integration of exercise 3 and 4 in object oriented course and he called "Maze of waze 2". The project is focused on graph and its possibilities (play manualy and automaticly game).
-The project includ 2 executible files of jar (online and offline). 
+The project includ 2 executible files of jar Ex4 and Ex4offline (online and offline). 
 
 **Packages:**
 * gamae client
